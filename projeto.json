@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "nome": "Calculadora",
+  "linguagem": "TypeScript",
+  "descricao": "Calculadora com operações básicas, científicas e histórico local.",
+  "execucao": "node calculadora.ts soma 2 3",
+  "teste": [
+    "node",
+    "teste.ts"
+  ]
+}
